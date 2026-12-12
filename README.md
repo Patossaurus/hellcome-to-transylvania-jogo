@@ -68,8 +68,10 @@ Tudo se faz com o mouse. As teclas, para quem prefere:
 </table>
 
 ![O registro de hóspedes no computador da recepção](fotos/computador.gif)
+O registro de hóspedes roda no computador da recepção. A reserva de quem chega abre sozinha.
 
 ---
 
 Hellcome to Transylvania é ficção. Hóspedes, hotel e tudo o que acontece nele são inventados.
+
 © Todos os direitos reservados. O jogo é gratuito para baixar e jogar; não é permitido redistribuir ou modificar os arquivos.
