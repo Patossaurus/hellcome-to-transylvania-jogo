@@ -12,7 +12,7 @@ Você assume a recepção do único hotel da Transilvânia que só recebe criatu
 
 | Sistema | Baixe | Precisa de |
 |---|---|---|
-| **Windows** 10 ou 11 (64 bits) | [`Hellcome-to-Transylvania-1.2.exe`](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.2/Hellcome-to-Transylvania-1.2.exe) | nada: é só baixar e abrir |
+| **Windows** 10 ou 11 (64 bits) | [`Hellcome-to-Transylvania-1.3.exe`](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.3/Hellcome-to-Transylvania-1.3.exe) | nada: é só baixar e abrir |
 
 1. Baixe o `.exe` e dê dois cliques. É um arquivo só, com o jogo inteiro dentro.
 2. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações › Executar assim mesmo**. O aviso aparece porque o jogo não tem certificado pago de editor.
@@ -58,8 +58,11 @@ Tudo se faz com o mouse. As teclas, para quem prefere:
 </tr>
 </table>
 
-![O registro de hóspedes no computador da recepção](fotos/computador.gif)
-O registro de hóspedes roda no computador da recepção. A reserva de quem chega abre sozinha.
+![O rádio repete a ordem do dia e um sinal de impostor, com as palavras-chave grifadas](fotos/boletim.gif)
+O rádio grifa o que importa: em âmbar o que conferir no balcão, em vermelho quando recusar.
+
+![O registro de hóspedes e o checklist no computador da recepção](fotos/computador.gif)
+O registro de hóspedes roda no computador da recepção, e a reserva de quem chega abre sozinha. Embaixo, o checklist junta as regras e os sinais da noite: marque o que conferiu, e ele diz se é chave ou botão vermelho.
 
 ---
 
