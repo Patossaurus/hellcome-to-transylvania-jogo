@@ -8,7 +8,17 @@ Você assume a recepção do único hotel da Transilvânia que só recebe criatu
 
 ## Comprar
 
-O jogo vai ser vendido pela **itch.io**, a partir de **US$ 5**, para Windows 10 e 11. A página de compra ainda está sendo montada; quando abrir, o link entra aqui.
+À venda na **[itch.io](https://patossaur.itch.io/hellcome-to-transylvania)**, para Windows 10 e 11.
+
+| Você paga | Leva |
+|---|---|
+| **US$ 5** | o jogo, versão 1.3 |
+| **US$ 7,90** | o jogo, as ilustrações dos hóspedes, a trilha da casa e as rádios |
+| **US$ 9,90** | tudo isso e o projeto Unity 6 completo |
+
+<a href="https://patossaur.itch.io/hellcome-to-transylvania"><img src="https://img.shields.io/badge/comprar%20no%20itch.io%20%C2%B7%20US%24%205-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Comprar no itch.io por US$ 5"></a>
+
+As 6 músicas da rádio 56.3 saem de graça, separadas do jogo: **[Rádio Saudade](https://patossaur.itch.io/radio-saudade)**.
 
 ## Como se joga
 
@@ -58,4 +68,4 @@ O registro de hóspedes roda no computador da recepção, e a reserva de quem ch
 
 Hellcome to Transylvania é ficção. Hóspedes, hotel e tudo o que acontece nele são inventados.
 
-© Todos os direitos reservados. O jogo é gratuito para baixar e jogar; não é permitido redistribuir ou modificar os arquivos.
+© Todos os direitos reservados. Não é permitido redistribuir ou modificar os arquivos do jogo. Os pacotes de arte e som e do projeto Unity têm licença própria, que vem dentro de cada um.
