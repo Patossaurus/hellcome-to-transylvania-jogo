@@ -6,19 +6,9 @@
 
 Você assume a recepção do único hotel da Transilvânia que só recebe criaturas da noite. Vampiros, lobisomens, múmias e bruxas têm reserva e pagam em dia. O problema são os outros: os que copiam o rosto de um hóspede de verdade e esperam, com toda a educação, que você entregue a chave. Confira a ficha no computador, passe os itens do balcão em quem estiver na sua frente, consulte o bestiário e decida, antes que o pavio chegue à bomba, quem sobe para o quarto e quem fica do lado de fora. São dez noites de contrato, um mercador que aparece a cada duas e, para quem sobreviver, o Turno Infinito.
 
-## Baixar
+## Comprar
 
-**[Página de downloads](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/latest)**
-
-| Sistema | Baixe | Precisa de |
-|---|---|---|
-| **Windows** 10 ou 11 (64 bits) | [`Hellcome-to-Transylvania-1.3.exe`](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.3/Hellcome-to-Transylvania-1.3.exe) | nada: é só baixar e abrir |
-
-1. Baixe o `.exe` e dê dois cliques. É um arquivo só, com o jogo inteiro dentro.
-2. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações › Executar assim mesmo**. O aviso aparece porque o jogo não tem certificado pago de editor.
-3. Na primeira vez, uma janelinha *"Preparando a recepção…"* instala o jogo por alguns segundos. Depois ele abre direto.
-
-O jogo fica em `%LOCALAPPDATA%\HellcomeToTransylvania` e o progresso em `%USERPROFILE%\AppData\LocalLow\Hellcome`. Para desinstalar, apague as duas pastas e o `.exe`.
+O jogo vai ser vendido pela **itch.io**, a partir de **US$ 5**, para Windows 10 e 11. A página de compra ainda está sendo montada; quando abrir, o link entra aqui.
 
 ## Como se joga
 
