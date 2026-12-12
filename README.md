@@ -12,7 +12,7 @@ Você assume a recepção do único hotel da Transilvânia que só recebe criatu
 
 | Sistema | Baixe | Precisa de |
 |---|---|---|
-| **Windows** 10 ou 11 (64 bits) | [`Hellcome-to-Transylvania-1.1.exe`](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.1/Hellcome-to-Transylvania-1.1.exe) | nada: é só baixar e abrir |
+| **Windows** 10 ou 11 (64 bits) | [`Hellcome-to-Transylvania-1.2.exe`](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.2/Hellcome-to-Transylvania-1.2.exe) | nada: é só baixar e abrir |
 
 1. Baixe o `.exe` e dê dois cliques. É um arquivo só, com o jogo inteiro dentro.
 2. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações › Executar assim mesmo**. O aviso aparece porque o jogo não tem certificado pago de editor.
