@@ -2,9 +2,7 @@
 
 **Todo monstro é bem-vindo. Nem todo hóspede é um monstro.**
 
-[![O trailer](fotos/trailer.gif)](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.0/Hellcome-to-Transylvania-trailer.mp4)
-
-**[Baixe o trailer inteiro (1min32, 60 MB)](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.0/Hellcome-to-Transylvania-trailer.mp4)**
+![O trailer](fotos/trailer.gif)
 
 Você assume a recepção do único hotel da Transilvânia que só recebe criaturas da noite. Vampiros, lobisomens, múmias e bruxas têm reserva e pagam em dia. O problema são os outros: os que copiam o rosto de um hóspede de verdade e esperam, com toda a educação, que você entregue a chave. Confira a ficha no computador, passe os itens do balcão em quem estiver na sua frente, consulte o bestiário e decida, antes que o pavio chegue à bomba, quem sobe para o quarto e quem fica do lado de fora. São dez noites de contrato, um mercador que aparece a cada duas e, para quem sobreviver, o Turno Infinito.
 
@@ -15,19 +13,12 @@ Você assume a recepção do único hotel da Transilvânia que só recebe criatu
 | Sistema | Baixe | Precisa de |
 |---|---|---|
 | **Windows** 10 ou 11 (64 bits) | [`Hellcome-to-Transylvania-1.0.exe`](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.0/Hellcome-to-Transylvania-1.0.exe) | nada: é só baixar e abrir |
-| **macOS** 12 ou mais novo | [`Hellcome-to-Transylvania-1.0-macOS.zip`](https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/download/v1.0/Hellcome-to-Transylvania-1.0-macOS.zip) | Mac com chip da Apple ou Intel |
 
-### Windows
 1. Baixe o `.exe` e dê dois cliques. É um arquivo só, com o jogo inteiro dentro.
 2. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações › Executar assim mesmo**. O aviso aparece porque o jogo não tem certificado pago de editor.
 3. Na primeira vez, uma janelinha *"Preparando a recepção…"* instala o jogo por alguns segundos. Depois ele abre direto.
 
 O jogo fica em `%LOCALAPPDATA%\HellcomeToTransylvania` e o progresso em `%USERPROFILE%\AppData\LocalLow\Hellcome`. Para desinstalar, apague as duas pastas e o `.exe`.
-Prefere sem instalação? Na página de downloads há também `Hellcome-to-Transylvania-1.0-Windows.zip`: extraia tudo e abra `Hellcome to Transylvania.exe`.
-
-### macOS
-1. Dê dois cliques no zip e abra **Hellcome to Transylvania**.
-2. Na primeira vez o Mac diz que não pode verificar o desenvolvedor. Clique em **OK**, vá em **Ajustes do Sistema › Privacidade e Segurança**, desça até o aviso do Hellcome to Transylvania e clique em **Abrir Mesmo Assim**. Daí em diante ele abre direto.
 
 ## Como se joga
 
