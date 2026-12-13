@@ -6,7 +6,7 @@
 
 You take over the front desk of the only hotel in Transylvania that hosts nothing but creatures of the night. Vampires, werewolves, mummies and witches have reservations and pay on time. The problem is the others: the ones who copy a real guest's face and wait, very politely, for you to hand over the key. Check the file on the computer, try the desk items on whoever is in front of you, look it up in the bestiary and decide, before the fuse reaches the bomb, who goes up to a room and who stays outside. Ten contract nights, a merchant who shows up every other night and, for those who survive, the Endless Shift.
 
-> The game is in **Brazilian Portuguese**.
+> The game plays in **English** or **Brazilian Portuguese**: switch the language in Options or in the pause menu (on first launch it follows your system language). The voices are in Portuguese; the subtitles follow the language you pick.
 
 ## Buy
 
