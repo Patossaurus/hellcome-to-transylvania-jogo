@@ -14,7 +14,7 @@ On sale on **[itch.io](https://patossaur.itch.io/hellcome-to-transylvania)**, fo
 
 | You pay | You get |
 |---|---|
-| **$5** | the game, version 1.3 |
+| **$5** | the game, version 1.4 |
 | **$7.90** | the game, the guest illustrations, the house soundtrack and the radio stations |
 | **$19.90** | all of that and the full Unity 6 project |
 

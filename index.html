@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hellcome to Transylvania · a recepção de um hotel de monstros</title>
+<meta name="description" content="Você é a recepcionista do único hotel da Transilvânia que só recebe criaturas da noite. Confira a ficha, examine quem está no balcão e não entregue a chave a um impostor. Para Windows, a partir de US$ 5.">
+<meta name="theme-color" content="#0b070c">
+<link rel="icon" href="site/img/icone.png" type="image/png">
+<link rel="apple-touch-icon" href="site/img/icone-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hellcome to Transylvania">
+<meta property="og:description" content="Todo monstro é bem-vindo. Nem todo hóspede é um monstro. A recepção de um hotel de monstros, para Windows, a partir de US$ 5.">
+<meta property="og:url" content="https://patossaurus.github.io/hellcome-to-transylvania-jogo/">
+<meta property="og:image" content="https://patossaurus.github.io/hellcome-to-transylvania-jogo/site/img/compartilhar.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="site/fontes/bestiario-titulo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="site/fontes/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site/estilo.css?v=4">
+</head>
+<body>
+
+<div class="pavio" aria-hidden="true"><div class="corda"></div><div class="faisca"></div><svg class="bomba" viewBox="0 0 32 32"><circle cx="15" cy="18" r="12" fill="#1c0f1c" stroke="#3c2648" stroke-width="2"/><rect x="21" y="3" width="6" height="6" rx="1" transform="rotate(35 24 6)" fill="#5c4658"/><circle cx="11" cy="13" r="3" fill="#6a5468"/><path d="M10 17h10v4l-2 2h-6l-2-2z" fill="#f6ecff"/><circle cx="13" cy="19" r="1.4" fill="#1c0f1c"/><circle cx="17" cy="19" r="1.4" fill="#1c0f1c"/></svg></div>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Hellcome to Transylvania, voltar ao início"><img src="site/img/logo-pequeno.webp" alt="" width="120" height="67"></a>
+  <nav aria-label="Seções">
+    <a href="#noite">O jogo</a>
+    <a href="#elenco">O elenco</a>
+    <a href="#trailer">Trailer</a>
+    <a href="#precos">Preços</a>
+  </nav>
+  <a class="botao botao-pequeno" href="https://patossaur.itch.io/hellcome-to-transylvania" data-itch>Comprar · US$ 5</a>
+</header>
+
+<main>
+
+<section class="abertura" id="inicio">
+  <video class="fundo" muted loop playsinline autoplay preload="auto" poster="site/video/fundo.jpg" aria-hidden="true"><source src="site/video/fundo.mp4" type="video/mp4"></video>
+  <div class="abertura-miolo">
+    <h1><img class="logo" src="site/img/logo.webp" alt="Hellcome to Transylvania" width="1200" height="670"></h1>
+    <p class="lema">Todo monstro é bem-vindo. <span>Nem todo hóspede é um monstro.</span></p>
+    <p class="chamada">Você assume a recepção do único hotel da Transilvânia que só recebe criaturas da noite. Os hóspedes têm reserva e pagam em dia. O problema são os que copiaram o rosto de um deles e esperam, com toda a educação, que você entregue a chave.</p>
+    <div class="acoes">
+      <a class="botao" href="https://patossaur.itch.io/hellcome-to-transylvania" data-itch>Comprar por US$ 5</a>
+      <a class="botao botao-vazado" href="#trailer" data-ver-trailer>▶ Ver o trailer</a>
+    </div>
+    <p class="miudo">Windows 10 e 11 · em português e em inglês · pagamento pela itch.io</p>
+  </div>
+  <a class="descer" href="#numeros" aria-label="Descer para conhecer o jogo">▼</a>
+</section>
+
+<section class="numeros" id="numeros" aria-label="O jogo em números">
+  <div data-surge><b>10</b><span>noites de contrato</span></div>
+  <div data-surge><b>50</b><span>hóspedes na agenda</span></div>
+  <div data-surge><b>11</b><span>espécies</span></div>
+  <div data-surge><b>6</b><span>finais</span></div>
+  <div data-surge><b>∞</b><span>o Turno Infinito</span></div>
+</section>
+
+<section class="secao noite" id="noite">
+  <header class="cabeca" data-surge>
+    <p class="rotulo">Uma noite na recepção</p>
+    <h2>Três minutos por noite. A fila já está na porta.</h2>
+    <p>O pavio acende, o rádio dá o boletim e o primeiro hóspede toca o sininho. Até a bomba, cada um sobe para o quarto ou fica do lado de fora. Quem decide é você.</p>
+  </header>
+
+  <article class="passo" data-surge>
+    <div class="tela"><video muted loop playsinline preload="none" poster="site/video/boletim.jpg" data-src="site/video/boletim.mp4" aria-label="O rádio repete a ordem do dia e um sinal de impostor, com as palavras grifadas"></video></div>
+    <div class="texto">
+      <p class="num">01</p>
+      <h3>Ouça o rádio</h3>
+      <p>Todo dia a 66.6 avisa quem não entra e o que denuncia um impostor. O que importa vem grifado: em <em class="ambar">âmbar</em>, o que conferir no balcão; em <em class="rubi">vermelho</em>, quando recusar.</p>
+    </div>
+  </article>
+
+  <article class="passo" data-surge>
+    <div class="tela"><video muted loop playsinline preload="none" poster="site/video/computador.jpg" data-src="site/video/computador.mp4" aria-label="O registro de hóspedes e o checklist no computador da recepção"></video></div>
+    <div class="texto">
+      <p class="num">02</p>
+      <h3>Confira a ficha</h3>
+      <p>O computador da recepção abre a reserva de quem chegou: nome, espécie, quarto e se ela ainda está em aberto. Embaixo, o checklist junta as regras da noite e os sinais anunciados. Marque o que conferiu, e ele diz se é chave ou botão vermelho.</p>
+    </div>
+  </article>
+
+  <article class="passo" data-surge>
+    <div class="tela"><video muted loop playsinline preload="none" poster="site/video/lupa.jpg" data-src="site/video/lupa.mp4" aria-label="A lupa e a câmera espiritual numa boneca"></video></div>
+    <div class="texto">
+      <p class="num">03</p>
+      <h3>Examine quem está no balcão</h3>
+      <p>Lupa, termômetro, estetoscópio, espelho de prata, câmera espiritual: cada item mostra uma coisa, e o livro do balcão diz o que é normal em cada espécie. Alguns impostores só se entregam na imagem, por um instante.</p>
+      <div class="tela tela-mini"><video muted loop playsinline preload="none" poster="site/video/falha.jpg" data-src="site/video/falha.mp4" aria-label="A imagem de uma bruxa falha por um instante"></video></div>
+    </div>
+  </article>
+
+  <article class="passo" data-surge>
+    <div class="tela"><video muted loop playsinline preload="none" poster="site/video/libera.jpg" data-src="site/video/libera.mp4" aria-label="A chave sai do painel e vai para a mão do lobisomem"></video></div>
+    <div class="texto">
+      <p class="num">04</p>
+      <h3>Chave certa ou botão vermelho</h3>
+      <p>Para deixar subir: a chave do quarto, a mão do hóspede, o botão verde. Para barrar, o vermelho. Se o barrado não aceitar o não, espere o ponteiro chegar ao vermelho e atire.</p>
+      <div class="tela tela-mini"><video muted loop playsinline preload="none" poster="site/video/ataque.jpg" data-src="site/video/ataque.mp4" aria-label="Um impostor barrado vira monstro e leva um tiro"></video></div>
+    </div>
+  </article>
+
+  <p class="regra" data-surge>Errou uma vez, o contrato volta para a primeira noite.</p>
+</section>
+
+<section class="secao elenco" id="elenco">
+  <header class="cabeca" data-surge>
+    <p class="rotulo">O elenco</p>
+    <h2>Hóspedes de tradição</h2>
+    <p>Cinquenta nomes na agenda, de onze espécies, e cada um chega do seu jeito. Passe o mouse com atenção: um deles não é quem diz.</p>
+  </header>
+  <div class="cartas">
+    <figure class="carta" data-surge><img src="site/img/elenco/vampiro.webp" alt="Um vampiro de capa vermelha" loading="lazy" width="600" height="800"><figcaption><b>Conde Nado</b>“O título vem separado do nome, por gentileza.”</figcaption></figure>
+    <figure class="carta" data-surge><img src="site/img/elenco/vampira.webp" alt="Uma vampira de vestido escuro" loading="lazy" width="600" height="800"><figcaption><b>Baronesa Ottoni</b>“Viúva. Sete vezes, para o formulário.”</figcaption></figure>
+    <figure class="carta" data-surge><img src="site/img/elenco/lobisomem.webp" alt="Um lobisomem de suspensórios" loading="lazy" width="600" height="800"><figcaption><b>Lupércio Matilha</b>“Os outros onze estão estacionando.”</figcaption></figure>
+    <figure class="carta" data-surge><img src="site/img/elenco/bruxa.webp" alt="Uma bruxa de chapéu pontudo e vassoura" loading="lazy" width="600" height="800"><figcaption><b>Dalva Sampaio</b>“Eu já sabia que era você na recepção.”</figcaption></figure>
+    <figure class="carta" data-surge><img src="site/img/elenco/mumia.webp" alt="Uma múmia com coroa egípcia" loading="lazy" width="600" height="800"><figcaption><b>Samira Abdalla</b>“Se vierem atrás das minhas joias, diga que fui enterrada com elas.”</figcaption></figure>
+    <figure class="carta" data-surge><img src="site/img/elenco/boneca.webp" alt="Uma boneca de porcelana" loading="lazy" width="600" height="800"><figcaption><b>Maria Cecília</b>“Eu era da filha do dono. Agora eu sou minha.”</figcaption></figure>
+    <figure class="carta" data-surge><img src="site/img/elenco/noiva.webp" alt="Uma noiva fantasma de véu" loading="lazy" width="600" height="800"><figcaption><b>Noêmia Alencar</b>“Reservei para dois em 1931. Continuo esperando.”</figcaption></figure>
+    <figure class="carta" data-surge><img src="site/img/elenco/diabo.webp" alt="Um diabo de terno verde" loading="lazy" width="600" height="800"><figcaption><b>Doutor Macedo</b>“Advogado. Sim, daqueles.”</figcaption></figure>
+  </div>
+</section>
+
+<section class="secao mercador" id="mercador">
+  <div class="mercador-arte" data-surge><img src="site/img/elenco/mercador.webp" alt="Um vulto de capuz com chaves, cadeado e relógio pendurados" loading="lazy" width="600" height="800"></div>
+  <div class="mercador-texto" data-surge>
+    <p class="rotulo">A cada duas noites</p>
+    <blockquote>“O dono disto aqui não vai sentir falta.”</blockquote>
+    <p>Alguém abre uma mala no balcão. As peças de dentro ajudam a ver o que o rosto esconde.</p>
+    <blockquote class="menor">“Dois por noite. Fiado, só para quem já morreu.”</blockquote>
+    <div class="tela"><video muted loop playsinline preload="none" poster="site/video/loja.jpg" data-src="site/video/loja.mp4" aria-label="O mercador abre a mala no balcão"></video></div>
+  </div>
+</section>
+
+<section class="secao mais" id="mais">
+  <header class="cabeca" data-surge>
+    <p class="rotulo">E o que mais cabe na recepção</p>
+    <h2>A casa tem toda a paciência do mundo</h2>
+  </header>
+  <div class="ladrilhos">
+    <article data-surge><h3>Rádio de seis estações</h3><p>Valsa, lofi de baile funk, o que a galera pede, darkwave para dançar sozinho e uma frequência fora da régua. A trilha inteira foi composta para o jogo.</p></article>
+    <article data-surge><h3>Covas 95</h3><p>O sistema do computador tem registro, boletim, checklist, uma lixeira cheia de bilhetes antigos e um campo minado de covas.</p></article>
+    <article data-surge><h3>O livro do balcão</h3><p>Um bestiário que abre de verdade, com o que é normal em cada espécie e o boletim do dia.</p></article>
+    <article data-surge><h3>Noites que mudam</h3><p>Telefone tocando do quarto errado, batidas fora de hora, apagão e uma voz no rádio que não é a da casa.</p></article>
+    <article data-surge><h3>Seis finais</h3><p>Funcionário do mês é só um deles.</p></article>
+    <article data-surge><h3>Turno Infinito</h3><p>Depois do contrato, um pavio só e uma fila que não acaba.</p></article>
+  </div>
+</section>
+
+<section class="secao trailer" id="trailer">
+  <header class="cabeca" data-surge><p class="rotulo">O trailer</p><h2>Com som, de preferência</h2></header>
+  <div class="tela tela-grande" data-surge><video controls playsinline preload="none" poster="site/video/trailer.jpg" id="trailer-video"><source src="site/video/trailer.mp4" type="video/mp4"></video></div>
+</section>
+
+<section class="secao precos" id="precos">
+  <header class="cabeca" data-surge>
+    <p class="rotulo">Fique com a chave</p>
+    <h2>Escolha o que leva</h2>
+    <p>A compra é na itch.io, com cartão ou PayPal. Lá você escolhe quanto pagar: cada valor leva tudo o que vem antes dele.</p>
+  </header>
+  <div class="planos">
+    <article class="plano destaque" data-surge>
+      <p class="selo">Comece por aqui</p>
+      <h3>O jogo</h3>
+      <p class="preco"><span>US$</span>5</p>
+      <p class="sub">ou mais, se quiser apoiar</p>
+      <ul>
+        <li>Hellcome to Transylvania para Windows</li>
+        <li>As dez noites, o Turno Infinito e os seis finais</li>
+        <li>As próximas versões sem pagar de novo</li>
+      </ul>
+      <a class="botao" href="https://patossaur.itch.io/hellcome-to-transylvania" data-itch>Comprar o jogo</a>
+    </article>
+    <article class="plano" data-surge>
+      <h3>Jogo, arte e som</h3>
+      <p class="preco"><span>US$</span>7,90</p>
+      <p class="sub">a partir de</p>
+      <ul>
+        <li>Tudo do jogo</li>
+        <li>As ilustrações dos hóspedes, em todas as expressões</li>
+        <li>A trilha da casa e as músicas das rádios</li>
+        <li>Para usar nos seus projetos</li>
+      </ul>
+      <a class="botao botao-vazado" href="https://patossaur.itch.io/hellcome-to-transylvania" data-itch>Levar arte e som</a>
+    </article>
+    <article class="plano" data-surge>
+      <h3>O projeto inteiro</h3>
+      <p class="preco"><span>US$</span>29,90</p>
+      <p class="sub">a partir de</p>
+      <ul>
+        <li>Tudo de arte e som</li>
+        <li>O projeto Unity 6 com o código em C#</li>
+        <li>O kit da tela de tubo, as cenas e os sistemas do jogo</li>
+        <li>As ferramentas que geram a música, os ícones e o livro</li>
+      </ul>
+      <a class="botao botao-vazado" href="https://patossaur.itch.io/hellcome-to-transylvania" data-itch>Levar o projeto</a>
+    </article>
+  </div>
+</section>
+
+<section class="secao perguntas" id="perguntas">
+  <header class="cabeca" data-surge><p class="rotulo">Perguntas no balcão</p><h2>Antes de pedir a chave</h2></header>
+  <div class="lista" data-surge>
+    <details><summary>Roda no Mac ou no Linux?</summary><p>Por enquanto, só no Windows 10 e 11, de 64 bits.</p></details>
+    <details><summary>O Windows disse que protegeu o computador. E agora?</summary><p>Clique em <em>Mais informações</em> e depois em <em>Executar assim mesmo</em>. O aviso aparece porque o jogo não tem certificado pago de editor.</p></details>
+    <details><summary>Quanto tempo dura?</summary><p>Cada noite dura três minutos de relógio, e o contrato tem dez. Errou uma vez, volta para a primeira. Dura o tempo que a sua atenção aguentar.</p></details>
+    <details><summary>Está em que língua?</summary><p>Português do Brasil e inglês, do boletim do rádio às fichas do computador. O idioma se troca nas Opções ou na pausa; as vozes são em português, e a legenda acompanha a língua escolhida.</p></details>
+    <details><summary>Comprei. E as próximas versões?</summary><p>Ficam na mesma página da itch.io. Quem comprou baixa as novas sem pagar de novo.</p></details>
+  </div>
+</section>
+
+<section class="final" data-surge>
+  <img src="site/img/logo.webp" alt="" class="logo-final" loading="lazy" width="1200" height="670">
+  <p class="lema">A recepção abre às seis.</p>
+  <a class="botao" href="https://patossaur.itch.io/hellcome-to-transylvania" data-itch>Comprar por US$ 5</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p>Hellcome to Transylvania é ficção. Hóspedes, hotel e tudo o que acontece nele são inventados.</p>
+  <p>© 2026 Patossaurus. Todos os direitos reservados. Letra Departure Mono, de Helena Zhang, sob a SIL Open Font License.</p>
+</footer>
+
+<script src="site/pagina.js?v=2" defer></script>
+</body>
+</html>
