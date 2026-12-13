@@ -14,7 +14,7 @@ Você assume a recepção do único hotel da Transilvânia que só recebe criatu
 |---|---|
 | **US$ 5** | o jogo, versão 1.3 |
 | **US$ 7,90** | o jogo, as ilustrações dos hóspedes, a trilha da casa e as rádios |
-| **US$ 9,90** | tudo isso e o projeto Unity 6 completo |
+| **US$ 19,90** | tudo isso e o projeto Unity 6 completo |
 
 <a href="https://patossaur.itch.io/hellcome-to-transylvania"><img src="https://img.shields.io/badge/comprar%20no%20itch.io%20%C2%B7%20US%24%205-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Comprar no itch.io por US$ 5"></a>
 
