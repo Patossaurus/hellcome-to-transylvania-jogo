@@ -2,6 +2,8 @@
 
 **Every monster is welcome. Not every guest is a monster.**
 
+**[The game's website](https://patossaurus.github.io/hellcome-to-transylvania-jogo/)** (in Portuguese): the trailer with sound, a night at the desk, the cast and the prices.
+
 ![The trailer](fotos/trailer.gif)
 
 You take over the front desk of the only hotel in Transylvania that hosts nothing but creatures of the night. Vampires, werewolves, mummies and witches have reservations and pay on time. The problem is the others: the ones who copy a real guest's face and wait, very politely, for you to hand over the key. Check the file on the computer, try the desk items on whoever is in front of you, look it up in the bestiary and decide, before the fuse reaches the bomb, who goes up to a room and who stays outside. Ten contract nights, a merchant who shows up every other night and, for those who survive, the Endless Shift.
