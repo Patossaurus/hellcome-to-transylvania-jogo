@@ -1,71 +1,73 @@
 # Hellcome to Transylvania
 
-**Todo monstro é bem-vindo. Nem todo hóspede é um monstro.**
+**Every monster is welcome. Not every guest is a monster.**
 
-![O trailer](fotos/trailer.gif)
+![The trailer](fotos/trailer.gif)
 
-Você assume a recepção do único hotel da Transilvânia que só recebe criaturas da noite. Vampiros, lobisomens, múmias e bruxas têm reserva e pagam em dia. O problema são os outros: os que copiam o rosto de um hóspede de verdade e esperam, com toda a educação, que você entregue a chave. Confira a ficha no computador, passe os itens do balcão em quem estiver na sua frente, consulte o bestiário e decida, antes que o pavio chegue à bomba, quem sobe para o quarto e quem fica do lado de fora. São dez noites de contrato, um mercador que aparece a cada duas e, para quem sobreviver, o Turno Infinito.
+You take over the front desk of the only hotel in Transylvania that hosts nothing but creatures of the night. Vampires, werewolves, mummies and witches have reservations and pay on time. The problem is the others: the ones who copy a real guest's face and wait, very politely, for you to hand over the key. Check the file on the computer, try the desk items on whoever is in front of you, look it up in the bestiary and decide, before the fuse reaches the bomb, who goes up to a room and who stays outside. Ten contract nights, a merchant who shows up every other night and, for those who survive, the Endless Shift.
 
-## Comprar
+> The game is in **Brazilian Portuguese**.
 
-À venda na **[itch.io](https://patossaur.itch.io/hellcome-to-transylvania)**, para Windows 10 e 11.
+## Buy
 
-| Você paga | Leva |
+On sale on **[itch.io](https://patossaur.itch.io/hellcome-to-transylvania)**, for Windows 10 and 11.
+
+| You pay | You get |
 |---|---|
-| **US$ 5** | o jogo, versão 1.3 |
-| **US$ 7,90** | o jogo, as ilustrações dos hóspedes, a trilha da casa e as rádios |
-| **US$ 19,90** | tudo isso e o projeto Unity 6 completo |
+| **$5** | the game, version 1.3 |
+| **$7.90** | the game, the guest illustrations, the house soundtrack and the radio stations |
+| **$19.90** | all of that and the full Unity 6 project |
 
-<a href="https://patossaur.itch.io/hellcome-to-transylvania"><img src="https://img.shields.io/badge/comprar%20no%20itch.io%20%C2%B7%20US%24%205-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Comprar no itch.io por US$ 5"></a>
+<a href="https://patossaur.itch.io/hellcome-to-transylvania"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 
-As 6 músicas da rádio 56.3 saem de graça, separadas do jogo: **[Rádio Saudade](https://patossaur.itch.io/radio-saudade)**.
+The six tunes from radio station 56.3 are free, apart from the game: **[Rádio Saudade](https://patossaur.itch.io/radio-saudade)**.
 
-## Como se joga
+## How to play
 
-O hóspede chega sozinho, toca o sininho e se apresenta. Para deixar entrar, pegue a chave do quarto no painel, entregue na mão dele e aperte o botão verde. Para barrar, o vermelho. Errou uma vez, o contrato volta para a primeira noite.
+The guest arrives on their own, rings the bell and introduces themselves. To let them in, take the room key from the board, put it in their hand and press the green button. To turn them away, the red one. One mistake and the contract goes back to night one.
 
-Tudo se faz com o mouse. As teclas, para quem prefere:
+Everything works with the mouse. The keys, if you prefer:
 
-| Tecla | O que faz |
+| Key | What it does |
 |---|---|
-| **mouse** | olhar a recepção e clicar no que estiver nela |
-| **botão direito** | devolver ou retomar a chave, baixar a pistola, levantar do computador |
-| **S** | o painel de chaves |
-| **W** | o rosto do hóspede de perto |
-| **B** | o bestiário |
-| **1** a **0** | usar os itens, na ordem da telinha |
-| **A / D** | folhear o bestiário |
-| **Esc** | fechar o que estiver aberto; com tudo fechado, pausar |
+| **mouse** | look around the front desk and click on what's there |
+| **right button** | give back or take back the key, lower the pistol, get up from the computer |
+| **S** | the key board |
+| **W** | the guest's face up close |
+| **B** | the bestiary |
+| **1** to **0** | use the items, in the order shown on the little screen |
+| **A / D** | flip through the bestiary |
+| **Esc** | close whatever is open; with everything closed, pause |
 
-## Uma noite na recepção
+## A night at the front desk
 
 <table>
 <tr>
-<td width="50%"><img src="fotos/chegada.gif" alt="Um vampiro entra pela porta e toca o sininho"><br>Ninguém precisa ser chamado: o próximo já está na porta.</td>
-<td width="50%"><img src="fotos/lupa.gif" alt="A lupa e a câmera espiritual numa boneca"><br>A lupa e a câmera espiritual mostram o que o rosto esconde.</td>
+<td width="50%"><img src="fotos/chegada.gif" alt="A vampire comes through the door and rings the bell"><br>Nobody needs to be called: the next one is already at the door.</td>
+<td width="50%"><img src="fotos/lupa.gif" alt="The magnifying glass and the spirit camera on a doll"><br>The magnifying glass and the spirit camera show what the face hides.</td>
 </tr>
 <tr>
-<td><img src="fotos/falha.gif" alt="A imagem de uma bruxa falha por um instante"><br>Alguns impostores só se entregam na imagem, por um instante.</td>
-<td><img src="fotos/libera.gif" alt="A chave sai do painel e vai para a mão do lobisomem"><br>Chave certa, mão do hóspede, botão verde.</td>
+<td><img src="fotos/falha.gif" alt="A witch's image glitches for an instant"><br>Some impostors only give themselves away in the image, for an instant.</td>
+<td><img src="fotos/libera.gif" alt="The key leaves the board and goes into the werewolf's hand"><br>Right key, guest's hand, green button.</td>
 </tr>
 <tr>
-<td><img src="fotos/ataque.gif" alt="Um impostor barrado vira monstro e leva um tiro"><br>Barrou um impostor agressivo? Espere o ponteiro chegar ao vermelho e atire.</td>
-<td><img src="fotos/loja.gif" alt="O mercador abre a mala no balcão"><br>A cada duas noites, alguém abre uma mala no balcão.</td>
+<td><img src="fotos/ataque.gif" alt="A turned-away impostor becomes a monster and gets shot"><br>Turned away an aggressive impostor? Wait for the needle to hit red, then shoot.</td>
+<td><img src="fotos/loja.gif" alt="The merchant opens a suitcase on the counter"><br>Every other night, someone opens a suitcase on the counter.</td>
 </tr>
 <tr>
-<td><img src="fotos/radio.gif" alt="O rádio troca de estação até uma frequência fora da régua"><br>O rádio troca de estação. Uma delas não é para os seus ouvidos.</td>
-<td><img src="fotos/livro.gif" alt="O bestiário abre na página do lobisomem"><br>O bestiário diz como cada espécie é de verdade.</td>
+<td><img src="fotos/radio.gif" alt="The radio changes stations until a frequency off the dial"><br>The radio changes stations. One of them is not for your ears.</td>
+<td><img src="fotos/livro.gif" alt="The bestiary opens on the werewolf page"><br>The bestiary tells you what each species is really like.</td>
 </tr>
 </table>
 
-![O rádio repete a ordem do dia e um sinal de impostor, com as palavras-chave grifadas](fotos/boletim.gif)
-O rádio grifa o que importa: em âmbar o que conferir no balcão, em vermelho quando recusar.
+![The radio repeats the order of the day and an impostor sign, with the keywords highlighted](fotos/boletim.gif)
+The radio highlights what matters: in amber what to check at the desk, in red when to refuse.
 
-![O registro de hóspedes e o checklist no computador da recepção](fotos/computador.gif)
-O registro de hóspedes roda no computador da recepção, e a reserva de quem chega abre sozinha. Embaixo, o checklist junta as regras e os sinais da noite: marque o que conferiu, e ele diz se é chave ou botão vermelho.
+![The guest register and the checklist on the front-desk computer](fotos/computador.gif)
+The guest register runs on the front-desk computer, and the reservation of whoever arrives opens on its own. Below it, the checklist gathers the night's rules and signs: tick what you've checked, and it tells you whether it's the key or the red button.
 
 ---
 
-Hellcome to Transylvania é ficção. Hóspedes, hotel e tudo o que acontece nele são inventados.
+Hellcome to Transylvania is fiction. The guests, the hotel and everything that happens in it are made up.
 
-© Todos os direitos reservados. Não é permitido redistribuir ou modificar os arquivos do jogo. Os pacotes de arte e som e do projeto Unity têm licença própria, que vem dentro de cada um.
+© All rights reserved. You may not redistribute or modify the game files. The art-and-sound pack and the Unity project pack have their own license, included inside each one.
